@@ -3,3 +3,16 @@ Maccy.xcodeproj/project.xcworkspace/xcshareddata
 .idea
 .DS_Store
 Maccy/.DS_Store
+
+/lab/build/
+
+# Local experimental artifacts; never commit personal data
+/lab/private/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.xcresult/
+*.dmg
+*.app/
+.env
+.env.*

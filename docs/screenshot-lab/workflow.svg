@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Screenshot Lab — copy less, keep more.</title><desc id="desc">A normal macOS screenshot flows into clipboard history while the already-copied text stays unchanged.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#13201E"/><stop offset="1" stop-color="#1D3441"/></linearGradient><linearGradient id="photo" x2="1" y2="1"><stop stop-color="#90D1C7"/><stop offset="1" stop-color="#396A92"/></linearGradient></defs>
+<rect width="1200" height="440" rx="26" fill="url(#bg)"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+<text x="60" y="68" fill="#9FE1CD" font-size="16" letter-spacing="3" font-weight="700">MACCY / SCREENSHOT LAB</text>
+<text x="60" y="139" fill="#F7FAF8" font-size="54" font-weight="700">Copy less.</text><text x="60" y="196" fill="#F7FAF8" font-size="54" font-weight="700">Keep more.</text>
+<text x="60" y="245" fill="#ABC7CB" font-size="21">Your screenshots and copied items,</text><text x="60" y="274" fill="#ABC7CB" font-size="21">in one familiar history.</text>
+<rect x="60" y="315" width="186" height="46" rx="10" fill="#2F4D50"/><text x="153" y="345" text-anchor="middle" fill="#C8F5E8" font-size="20" font-weight="600">⇧  ⌘  4</text>
+<text x="60" y="400" fill="#96B5B5" font-size="13">INDIVIDUAL PROJECT • CONCEPT ILLUSTRATION</text>
+<rect x="648" y="56" width="493" height="330" rx="17" fill="#F3F5F2"/>
+<rect x="648" y="56" width="493" height="53" rx="17" fill="#DDE9E3"/>
+<rect x="648" y="90" width="493" height="19" fill="#DDE9E3"/>
+<circle cx="675" cy="82" r="5" fill="#B97D70"/><circle cx="691" cy="82" r="5" fill="#CEA66E"/><circle cx="707" cy="82" r="5" fill="#7FAF95"/>
+<text x="731" y="88" fill="#233A36" font-weight="700" font-size="15">Clipboard history</text><text x="1114" y="88" text-anchor="end" fill="#3C645C" font-size="14">⇧⌘C</text>
+<rect x="670" y="126" width="449" height="86" rx="12" fill="#FFF" stroke="#D6E1DD"/>
+<rect x="685" y="139" width="90" height="60" rx="6" fill="url(#photo)"/><path d="M685 188 L712 164 L731 185 L748 153 L775 188 Z" fill="#315D72"/><circle cx="760" cy="150" r="5" fill="#EAF1CB"/>
+<text x="795" y="157" fill="#253F3A" font-size="17" font-weight="700">Screenshot.png</text><text x="795" y="180" fill="#6C857F" font-size="13">Just saved • added to history</text>
+<rect x="670" y="221" width="449" height="68" rx="12" fill="#FFF" stroke="#D6E1DD"/><rect x="688" y="237" width="34" height="35" rx="7" fill="#D7EFE7"/><text x="705" y="259" text-anchor="middle" fill="#2B6152" font-weight="700" font-size="17">T</text><text x="740" y="248" fill="#253F3A" font-size="16" font-weight="700">Previously copied text</text><text x="740" y="268" fill="#6C857F" font-size="13">Still on your clipboard</text>
+<rect x="670" y="307" width="449" height="56" rx="10" fill="#E0F1E8"/><circle cx="694" cy="335" r="11" fill="#36866C"/><path d="M689 335 l4 4 l7 -8" stroke="#FFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="716" y="341" fill="#275C4D" font-size="14" font-weight="700">Screenshot imported. Clipboard untouched.</text>
+</g>
+</svg>
